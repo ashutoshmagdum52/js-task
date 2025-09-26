@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        
+        //the arrow function
+        myFunction =(a,b) => a + b;
+        document.write(myFunction(6,4));
+
+        const func = (param1,param2) => {
+            return param1 * param2;
+        
+        };
+        document.write("<br>" + func(3,4));
+
+        // spread oprator
+        const arr1 = [1, 2, 3];
+        const arr2 = [4, 5, 6];
+        const arr3 = [...arr1, ...arr2];
+
+        document.write("<br>" + arr3);
+
+        
+        //function
+        function mFunction(p1,p2){
+            return p1*p2;
+        }
+        document.write("<br>" + mFunction(3,4));
+
+        
+        //promise
+    let myPromise = new Promise((resolve, reject) => {
+    let x = 10;
+
+    if (x > 5) {
+        resolve("x is greater than 5");
+    } else {
+        reject("x is not greater than 5");
+    }
+});
+
+myPromise
+    .then(result => document.write(result))   // success case
+    .catch(error => document.write(error));   // failure case
+
+
+    // Map example
+    let fruits = new Map();
+    fruits.set("apple", 10);
+    fruits.set("banana", 20);
+    fruits.set("orange", 15);
+
+    document.write("<br>Fruits Map:<br>");
+    fruits.forEach((value, key) => {
+        document.write(key + ": " + value + "<br>");
+    });
+
+
+
+
+    // task 24-9
+
+
+    //square of array
+    let nums = [1,2,3,4,5];
+    let square = nums.map(num => num * num);
+
+    console.log(square);
+    document.write(square + "<br>");
+
+
+
+
+//largest num
+    let number = [12,32,14,56,78,43];
+    let largest = Math.max(...number);
+
+    document.write("largest number is:",largest + "<br>");
+
+
+
+
+//factorial of number
+    function factorial(n) {
+    if (n < 0) return "Factorial not defined for negative numbers";
+    let result = 1;
+    for (let i = 1; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}
+
+console.log(factorial(5)); // 120
+console.log(factorial(0)); // 1
+document.write(factorial(5) + "<br>");
+
+    
+    </script>
+</body>
+</html>

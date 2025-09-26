@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Numbers 1 to 10</title>
+</head>
+<body>
+  <h2>Numbers from 1 to 10:</h2>
+
+
+  <script>
+    
+//22-9-25
+
+// positive negative and zero
+    let num = 0;
+
+    if (num > 0){
+        console.log(num + " is positive");
+        document.write(num + " is positive");
+
+    } else if (num < 0){
+        console.log(num + "is negative");
+        document.write(num + " is negative");
+
+    }else{
+        console.log(" the number is zero ");
+        document.write(num + " the number is zero");
+    }
+
+// 1 to 10
+
+ for (let i = 1; i <= 10; i++) {
+            document.write(i + "<br>");
+        }
+
+
+
+        //properties of object
+        const person = {
+            firstname: "ashutosh",
+            lastname :"magdum",
+            age : 22,
+            city : "kolhapur"
+
+        };
+        
+
+        for (let key in person){
+            document.write(key + " : " + person[key] + "<br>");
+        }
+  </script>
+</body>
+</html>
