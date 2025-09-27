@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+/*
+        // array ex
+        let cars = ["bmw", "audi", "ferrari"];
+        document.write(cars + "<br>");
+
+        // accessing array elements
+        let car = cars[0];
+        document.write(car + "<br>"); 
+
+        const fruits = ["apple", "banana","orange"];
+        let fruit = fruits[-1]; // accessing last element
+        document.write(fruit  + "<br>");
+
+
+        //array methods
+
+        //array.length
+        const animals = ["cat","dog","elephant"];
+        let length = animals.length;
+        document.write(length);
+        
+
+        let a= animals.length = 2;  //display first 2 elements
+        document.write(animals + "<br>");
+
+        // array.pop():remove last element
+        const birds = ["sparrow","pigeon","peacock"];
+        let bird = birds.pop();
+        document.write(birds + "<br>");
+
+        // array.push(): add element at last
+        birds.push("parrot");
+        document.write(birds + "<br>");
+
+        // array.shift(): remove first element
+        birds.shift();
+        document.write(birds + "<br>");
+
+        // array.unshift(): add element at first
+        birds.unshift("parrot");
+        document.write(birds + "<br>");
+
+// merge two arrays
+const arr1 = [1,2,3];
+const arr2 = [4,5,6];
+const merge = arr1.concat(arr2);
+document.write(merge + "<br>");
+
+       
+*/
+//sort array
+const num = [2,7,5,1,4];
+num.sort();
+document.write(num + "<br>"); 
+
+//reverse array
+num.reverse();
+document.write(num + "<br>");
+
+
+
+
+        
+//task 26-9
+const words = ["apple", "banana", "cherry", "date"];
+let length = words.map(word => word.length);
+document.write(length + "<br>");
+ 
+
+
+const names = ["ASHUTOSH MAGDUM","ABHISHEK CHAVAN","ROHIT PATIL"];
+let initials = names.map(name =>name.split(" ").map(w => w[0]).join(""));
+document.write(initials + "<br>");
+
+
+    </script>
+    
+</body>
+</html>
